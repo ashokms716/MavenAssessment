@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="3" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-03T12:07:39Z" name="Default suite" finished-at="2026-08-03T12:11:10Z" duration-ms="211010">
+    <groups>
+      <group name="log">
+        <method signature="TestExecution.loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" name="loginFunctionCheck" class="org.testexe.TestExecution"/>
+      </group> <!-- log -->
+      <group name="dashboard2">
+        <method signature="TestExecution.pimpageVerify()[pri:3, instance:org.testexe.TestExecution@48e1f6c7]" name="pimpageVerify" class="org.testexe.TestExecution"/>
+      </group> <!-- dashboard2 -->
+      <group name="dashboard">
+        <method signature="TestExecution.dashBoardAdminDetailsCheck()[pri:2, instance:org.testexe.TestExecution@48e1f6c7]" name="dashBoardAdminDetailsCheck" class="org.testexe.TestExecution"/>
+      </group> <!-- dashboard -->
+    </groups>
+    <test started-at="2026-08-03T12:07:39Z" name="Default test" finished-at="2026-08-03T12:11:10Z" duration-ms="211010">
+      <class name="org.testexe.TestExecution">
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:07:39Z" name="bfMethodPimPage" finished-at="2026-08-03T12:08:00Z" duration-ms="20436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:00Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:08:11Z" duration-ms="11596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:11Z" name="loginFunctionCheck" data-provider="TestDatas" finished-at="2026-08-03T12:08:26Z" duration-ms="14224" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ADMIN@@112233]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53080}, goog:processID: 14060, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53080/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e1d396777ad4625caa84d8eecb71da52]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53080}, goog:processID: 14060, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53080/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e1d396777ad4625caa84d8eecb71da52
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at org.helper.UtilityClass.waitsWebDriverwaitUrlContains(UtilityClass.java:83)
+at org.testexe.TestExecution.loginFunctionCheck(TestExecution.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:26Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:08:26Z" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:26Z" name="bfMethodPimPage" finished-at="2026-08-03T12:08:39Z" duration-ms="12714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:39Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:08:46Z" duration-ms="6934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:08:46Z" name="loginFunctionCheck" data-provider="TestDatas" finished-at="2026-08-03T12:09:03Z" duration-ms="16506" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[AdminData]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin@@123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53135}, goog:processID: 8124, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53135/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8eadf7333a8702eef2323b3798d6add9]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53135}, goog:processID: 8124, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53135/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8eadf7333a8702eef2323b3798d6add9
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at org.helper.UtilityClass.waitsWebDriverwaitUrlContains(UtilityClass.java:83)
+at org.testexe.TestExecution.loginFunctionCheck(TestExecution.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:03Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:09:03Z" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:03Z" name="bfMethodPimPage" finished-at="2026-08-03T12:09:18Z" duration-ms="14890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:18Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:09:29Z" duration-ms="10869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:29Z" name="loginFunctionCheck" data-provider="TestDatas" finished-at="2026-08-03T12:09:42Z" duration-ms="12961" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53197}, goog:processID: 13016, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53197/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c20ac7d6ebcad0d215ef38d20f6f1de8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53197}, goog:processID: 13016, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53197/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c20ac7d6ebcad0d215ef38d20f6f1de8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at org.helper.UtilityClass.waitsWebDriverwaitUrlContains(UtilityClass.java:83)
+at org.testexe.TestExecution.loginFunctionCheck(TestExecution.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:42Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:09:42Z" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:42Z" name="bfMethodPimPage" finished-at="2026-08-03T12:09:52Z" duration-ms="9839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:52Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:09:58Z" duration-ms="5550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:09:58Z" name="loginFunctionCheck" data-provider="TestDatas" finished-at="2026-08-03T12:10:09Z" duration-ms="11494" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53260}, goog:processID: 10748, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53260/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c30db782f8eaa7100c72523f02908ab6]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "dashboard". Current url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.71, chrome: {chromedriverVersion: 151.0.7922.71 (ef35003457e9..., userDataDir: C:\Users\admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53260}, goog:processID: 10748, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53260/devtoo..., se:cdpVersion: 151.0.7922.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c30db782f8eaa7100c72523f02908ab6
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at org.helper.UtilityClass.waitsWebDriverwaitUrlContains(UtilityClass.java:83)
+at org.testexe.TestExecution.loginFunctionCheck(TestExecution.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:09Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:10:10Z" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:10Z" name="bfMethodPimPage" finished-at="2026-08-03T12:10:16Z" duration-ms="6400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:16Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:10:24Z" duration-ms="7299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="loginFunctionCheck(java.lang.String, java.lang.String)[pri:1, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:24Z" name="loginFunctionCheck" data-provider="TestDatas" finished-at="2026-08-03T12:10:27Z" duration-ms="3248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:27Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:10:27Z" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:27Z" name="bfMethodPimPage" finished-at="2026-08-03T12:10:34Z" duration-ms="7473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:34Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:10:43Z" duration-ms="8978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="dashBoardAdminDetailsCheck()[pri:2, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:43Z" name="dashBoardAdminDetailsCheck" finished-at="2026-08-03T12:10:51Z" duration-ms="7557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashBoardAdminDetailsCheck -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:51Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:10:51Z" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+        <test-method is-config="true" signature="bfMethodPimPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:51Z" name="bfMethodPimPage" finished-at="2026-08-03T12:10:57Z" duration-ms="5160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodPimPage -->
+        <test-method is-config="true" signature="bfMethodStartingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:10:57Z" name="bfMethodStartingLoginPage" finished-at="2026-08-03T12:11:01Z" duration-ms="4707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfMethodStartingLoginPage -->
+        <test-method signature="pimpageVerify()[pri:3, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:11:01Z" name="pimpageVerify" finished-at="2026-08-03T12:11:10Z" duration-ms="8499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pimpageVerify -->
+        <test-method is-config="true" signature="afMethodClosingLoginPage()[pri:0, instance:org.testexe.TestExecution@48e1f6c7]" started-at="2026-08-03T12:11:10Z" name="afMethodClosingLoginPage" finished-at="2026-08-03T12:11:10Z" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afMethodClosingLoginPage -->
+      </class> <!-- org.testexe.TestExecution -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
