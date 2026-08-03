@@ -1,0 +1,2 @@
+# MavenAssessment
+Maven Project
